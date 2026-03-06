@@ -5,7 +5,20 @@ box-sizing: border-box;
 }
 
 .body {
-	/* Katherine Monroe UX/UI Designer */
+	/* Rectangle 10 */
+
+position: absolute;
+width: 462.17px;
+height: 749.45px;
+left: 61.77px;
+top: 52.29px;
+
+background: #F4F4F4;
+box-shadow: 14.424px 12.02px 0px #FFE975;
+border-radius: 24.04px;
+}
+
+.header {/* Katherine Monroe UX/UI Designer */
 
 .header-info {
 position: absolute;
