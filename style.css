@@ -1,0 +1,114 @@
+* {
+margin: 0;
+padding:0;
+box-sizing: border-box;
+}
+
+.body {
+	/* Katherine Monroe UX/UI Designer */
+
+.header-info {
+position: absolute;
+width: 216.96px;
+height: 54.09px;
+left: 96.63px;
+top: 78.13px;
+}
+
+.h1 {
+font-family: "Lato";
+font-style: normal;
+font-weight: 900;
+font-size: 21.636px;
+line-height: 140%;
+/* or 30px */
+color: #000000;
+}
+
+.specialization {
+	font-family: "Lato";
+font-weight: 500;
+font-style: Medium;
+font-size: 12.02px;
+line-height: 150%;
+letter-spacing: 0%;
+}
+
+.phone {
+
+	/* +99 (99) 9.9999-9999 */
+
+position: absolute;
+width: 85.06px;
+height: 16.83px;
+left: 96.33px;
+top: 126.21px;
+
+font-family: "Lato";
+font-style: normal;
+font-weight: 500;
+font-size: 8.41399px;
+line-height: 150%;
+/* or 13px */
+
+color: #0B0B0B;
+
+transform: rotate(0.04deg);
+}
+
+.email {
+/* katherinem@email.com */
+
+position: absolute;
+width: 102.17px;
+height: 16.83px;
+left: 185.58px;
+top: 126.3px;
+
+font-family: "Lato";
+font-style: normal;
+font-weight: 500;
+font-size: 8.41399px;
+line-height: 150%;
+/* or 13px */
+
+color: #0B0B0B;
+}
+
+.avatar-container {
+  position: relative; 
+  width: 160px;       
+  height: 160px;
+}
+
+.avatar-bg {
+	/* Avatar */
+
+position: absolute;
+width: 146.04px;
+height: 146.04px;
+left: 313.59px;
+top: 31.25px;
+}
+
+.avatar {
+	/* Frame 22 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 128.01px;
+height: 128.01px;
+left: 0px;
+top: 0px;
+
+border: 0.600999px solid #000000;
+border-radius: 7.21199px;
+}
+
+.avatar-container:hover .avatar-bg {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
+
+}
